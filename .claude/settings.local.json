@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(cargo init:*)",
+      "Bash(cargo run:*)",
+      "WebFetch(domain:docs.ditto.live)"
+    ]
+  }
+}
